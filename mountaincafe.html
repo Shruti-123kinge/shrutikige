@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mountain Café</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header / Navigation -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="#home">Mountain Café</a>
+            <nav class="nav">
+                <a href="#about">About</a>
+                <a href="#menu">Menu</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#contact" class="btn btn-small">Contact</a>
+            </nav>
+            <button class="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+        <div class="overlay"></div>
+        <div class="container hero-content">
+            <h1>Craft coffee, mountain views.</h1>
+            <p>Small-batch brews, fresh bakes, and a cozy corner to watch the clouds roll by.</p>
+            <a href="#menu" class="btn">Explore menu</a>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+        <div class="container grid two-col">
+            <div>
+                <h2>About us</h2>
+                <p>
+                    Mountain Café is a community spot inspired by the hills—serving ethically sourced coffee and seasonal pastries, baked fresh every morning. We believe in slow moments, good music, and conversations that linger as long as the aroma of a perfect pour-over.
+                </p>
+                <ul class="feature-list">
+                    <li><strong>Ethical sourcing:</strong> Direct-trade beans from small farms.</li>
+                    <li><strong>Fresh bakes:</strong> Daily croissants, tarts, and sourdough.</li>
+                    <li><strong>Cozy corners:</strong> Sunlit nooks, communal tables, and terrace seating.</li>
+                </ul>
+                <a href="#contact" class="btn btn-outline">Visit us</a>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=1200&auto=format&fit=crop" alt="Coffee cup on wooden table" height="300" width="300">
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Menu -->
+    <section id="menu" class="section section-accent">
+        <div class="container">
+            <h2>Menu</h2>
+            <div class="grid three-col cards">
+                <article class="menu-item card">
+                    <h3>House Pour-Over</h3>
+                    <p>Clean, bright, and balanced with citrus notes.</p>
+                    <div class="price">₹180</div>
+                </article>
+                <article class="menu-item card">
+                    <h3>Flat White</h3>
+                    <p>Velvety texture with a double shot of espresso.</p>
+                    <div class="price">₹220</div>
+                </article>
+                <article class="menu-item card">
+                    <h3>Cold Brew</h3>
+                    <p>Slow-steeped for 18 hours, naturally sweet.</p>
+                    <div class="price">₹200</div>
+                </article>
+                <article class="menu-item card">
+                    <h3>Almond Croissant</h3>
+                    <p>Buttery layers filled with almond frangipane.</p>
+                    <div class="price">₹160</div>
+                </article>
+                <article class="menu-item card">
+                    <h3>Seasonal Tart</h3>
+                    <p>Rotating fruits from local farms.</p>
+                    <div class="price">₹150</div>
+                </article>
+                <article class="menu-item card">
+                    <h3>Sourdough Toast</h3>
+                    <p>Served with herbed butter and jam.</p>
+                    <div class="price">₹140</div>
+                </article>
+            </div>
+            <p class="note">Prices include taxes. Vegan and gluten-free options available.</p>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="section">
+        <div class="container">
+            <h2>Gallery</h2>
+            <div class="masonry">
+                <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?q=80&w=1200&auto=format&fit=crop" alt="Latte art" height="300" width="300">
+                <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1200&auto=format&fit=crop" alt="Coffee grinder" height="300" width="300">
+                <img src="https://images.unsplash.com/photo-1517705008128-361805f42e86?q=80&w=1200&auto=format&fit=crop" alt="Fresh pastries" height="300" width="300">
+                <img src="https://images.unsplash.com/photo-1529070538774-1843cb3265df?q=80&w=1200&auto=format&fit=crop" alt="Cozy interior" height="300" width="300">
+                <img src="https://images.unsplash.com/photo-1461988091159-192b6df7054f?q=80&w=1200&auto=format&fit=crop" alt="Outdoor seating" height="300" width="300">
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section-muted">
+        <div class="container grid two-col">
+            <div>
+                <h2>Contact</h2>
+                <p>
+                    Drop by our Mawal location, or send us a note for event bookings and catering. We’d love to host your next open mic or art night.
+                </p>
+                <ul class="contact-list">
+                    <li><strong>Address:</strong> Hillview Road, Mawal, MH, India</li>
+                    <li><strong>Hours:</strong> Mon-Sun, 8:00-20:00 IST</li>
+                    <li><strong>Email:</strong> hello@mountaincafe.example</li>
+                    <li><strong>Phone:</strong> +91-90000-12345</li>
+                </ul>
+            </div>
+            <form class="card contact-form" aria-label="Contact form">
+                <label>
+          <span>Name</span>
+          <input type="text" placeholder="Your name" required />
+        </label>
+                <label>
+          <span>Email</span>
+          <input type="email" placeholder="you@example.com" required />
+        </label>
+                <label>
+          <span>Message</span>
+          <textarea rows="4" placeholder="Tell us about your event or request" required></textarea>
+        </label>
+                <button class="btn" type="submit">Send message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>© <span id="year"></span> Mountain Café. Crafted with care.</p>
+            <div class="socials">
+                <a href="#" aria-label="Instagram">Instagram</a>
+                <a href="#" aria-label="Facebook">Facebook</a>
+                <a href="#" aria-label="Maps">Maps</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile nav toggle
+        const hamburger = document.querySelector('.hamburger');
+        const nav = document.querySelector('.nav');
+        hamburger.addEventListener('click', () => {
+            nav.classList.toggle('open');
+            hamburger.classList.toggle('open');
+        });
+
+        // Dynamic year
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+
+</html>
